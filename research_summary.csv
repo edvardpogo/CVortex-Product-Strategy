@@ -1,0 +1,14 @@
+metric,value,unit,source_page
+interviews,21,count,53-57
+survey_sample,200,count,82-87
+resume_screening_time,4.2,min,89
+weekly_screening,7.6,hours,89
+weekly_interviews,3.8,hours,89
+weekly_total,11.4,hours,89
+irrelevant_over_half,58,percent,89
+no_same_day_contact,70,percent,91
+candidate_loss_ever,91,percent,91
+willing_ranking,68,percent,92
+willing_interview,58,percent,93
+willing_screening,55,percent,93
+fear_loss_human_contact,66,percent,93
